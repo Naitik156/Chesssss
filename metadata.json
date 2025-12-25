@@ -1,0 +1,5 @@
+{
+  "name": "Pro Chess Master",
+  "description": "A high-fidelity offline chess application featuring custom board themes, move validation, and a unique left-click arrow drawing system for planning moves.",
+  "requestFramePermissions": []
+}
